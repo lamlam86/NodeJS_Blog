@@ -1,0 +1,27 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "toi dang hoc",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon --inspect ./main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lamlam86/NodeJS_Blog.git"
+  },
+  "keywords": [
+    "blog",
+    "nodejs"
+  ],
+  "author": "m1nl4m",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lamlam86/NodeJS_Blog/issues"
+  },
+  "homepage": "https://github.com/lamlam86/NodeJS_Blog#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
